@@ -1,0 +1,6 @@
+*.exe
+*.obj
+*.o
+received_file
+capture.pcap
+*.pcapng
